@@ -66,7 +66,7 @@ class RecipeCard extends StatelessWidget {
           ? ClipRRect(
               borderRadius: BorderRadius.circular(AppConstants.radiusMedium),
               child: Image.file(
-                File(recipe.coverPath!),,
+                File(recipe.coverPath!),
                 width: size,
                 height: size,
                 fit: BoxFit.cover,
@@ -212,8 +212,8 @@ class RecipeCardGrid extends StatelessWidget {
         ),
       ),
       child: recipe.coverPath != null
-          ? Image.asset(
-              recipe.coverPath!,
+          ? Image.file(
+              File(recipe.coverPath!),
               height: height,
               width: double.infinity,
               fit: BoxFit.cover,
